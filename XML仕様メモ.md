@@ -12,7 +12,7 @@
 #### local_z
 ## labels
 ### label
-## material
+## materials
 ### material
 |属性名|意味|
 ---|---
