@@ -6,7 +6,7 @@ PMX形式のファイルのインポート・エクスポートを行うBlender�
 KAGAYAS氏の改変Blender2Pmxe([配布ミラー](https://bowlroll.net/file/145391))を、Blenderの2.80向けに改変したものです。
 
 
-## Blender2Pmxe からの仕様の変更点
+# Blender2Pmxe からの仕様の変更点
 
 Blenderの2.80でのバージョンアップで、マテリアル周りに大きな変更が加わったため、いくつかの機能は仕様を変更しています。
 
