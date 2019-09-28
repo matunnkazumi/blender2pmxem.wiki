@@ -5,13 +5,69 @@
 ### comment
 ### comment_e
 ## morphs
+### morph
+|属性名|意味|
+---|---
+|b_name||
+|group||
+|name||
+|name_e||
+
 ## bones
 ### bone
+|属性名|意味|
+---|---
+|b_name||
+|add_move||
+|add_rot||
+|after_physical||
+|fixed_axis||
+|ik||
+|level||
+|local_axis||
+|movable||
+|name||
+|name_e||
+|operational||
+|power||
+|rotatable||
+|visible||
+
 #### local_x
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
 #### local_y
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
 #### local_z
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
 ## labels
 ### label
+|属性名|意味|
+---|---
+|name||
+|name_e||
+|type||
+
+#### tab
+|属性名|意味|
+---|---
+|name||
+|type||
+
 ## materials
 ### material
 |属性名|意味|
@@ -76,4 +132,101 @@
 |type|0:無効 1:乗算スフィア 2:加算スフィア 3:サブTex|
 
 ## rigid_bodies
+
+### rigid
+|属性名|意味|
+---|---
+|attach||
+|friction||
+|group||
+|groups||
+|mass||
+|name||
+|name_e||
+|pos_dump||
+|restitution||
+|rot_dump||
+|shape||
+|type||
+
+#### size
+|属性名|意味|
+---|---
+|a||
+|b||
+|c||
+
+#### rot
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
 ## constraints
+
+### constraint
+|属性名|意味|
+---|---
+|body_A||
+|body_B||
+|name||
+|name_e||
+
+#### pos
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
+#### rot
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
+#### pos_limit
+##### from
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
+##### to
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
+#### rot_limit
+##### from
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
+##### to
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
+#### pos_spring
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
+#### rot_spring
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
