@@ -25,6 +25,7 @@ PMXエディタの同名機能を模倣したものです。頂点に乗って�
 ![XMLファイルを作成 オプション](images/UI_manual_object_mode_make_xml_options.png)
 
 * ボーンを修正
+
 |値|取り込むデータ|
 ---|---
 |なし|取り込みません|
