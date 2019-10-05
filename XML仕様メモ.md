@@ -1,46 +1,46 @@
 # pmxstatus
 ## pmdinfo
 ### name
+モデル名
 ### name_e
+モデル名英
 ### comment
+コメント
 ### comment_e
+コメント英
 ## morphs
 ### morph
+モーフ
 |属性名|意味|
 ---|---
-|b_name||
-|group||
-|name||
-|name_e||
+|b_name|Blender上のシェイプキー名|
+|group|操作パネル 1:眉 2:目 3:口 4:その他 |
+|name|モーフ名|
+|name_e|モーフ名英|
 
 ## bones
 ### bone
+ボーン
 |属性名|意味|
 ---|---
-|b_name||
-|add_move||
-|add_rot||
-|after_physical||
-|fixed_axis||
-|ik||
-|level||
-|local_axis||
-|movable||
-|name||
-|name_e||
-|operational||
-|power||
-|rotatable||
-|visible||
+|b_name|Blender上のボーン名|
+|add_move|移動付与|
+|add_rot|回転付与|
+|after_physical|物理後変形|
+|fixed_axis|軸固定|
+|ik|IK|
+|level|変形階層|
+|local_axis|ローカル軸|
+|movable|移動可能|
+|name|ボーン名|
+|name_e|ボーン名英|
+|operational|操作可|
+|power|付与率|
+|rotatable|回転可能|
+|visible|表示|
 
 #### local_x
-|属性名|意味|
----|---
-|x||
-|y||
-|z||
-
-#### local_y
+ローカル軸 X軸の方向ベクトル
 |属性名|意味|
 ---|---
 |x||
@@ -48,6 +48,7 @@
 |z||
 
 #### local_z
+ローカル軸 Z軸の方向ベクトル
 |属性名|意味|
 ---|---
 |x||
@@ -56,20 +57,23 @@
 
 ## labels
 ### label
+表示枠
 |属性名|意味|
 ---|---
-|name||
-|name_e||
-|type||
+|name|枠名|
+|name_e|枠名英|
+|type|特殊枠フラグ 0:通常枠 1:特殊枠|
 
 #### tab
+要素対象
 |属性名|意味|
 ---|---
-|name||
-|type||
+|name|要素対象のPMX上の名前|
+|type|要素対象 0:ボーン 1:モーフ|
 
 ## materials
 ### material
+材質
 |属性名|意味|
 ---|---
 |b_name|blender上のMaterial名|
@@ -134,29 +138,40 @@
 ## rigid_bodies
 
 ### rigid
+剛体
 |属性名|意味|
 ---|---
-|attach||
-|friction||
-|group||
-|groups||
-|mass||
-|name||
-|name_e||
-|pos_dump||
-|restitution||
-|rot_dump||
-|shape||
-|type||
+|attach|関連ボーンのPMX上ボーン名 関連なしの場合は`World`|
+|friction|摩擦力|
+|group|グループ|
+|groups|非衝突グループ フラグを10進数に変換したもの|
+|mass|質量|
+|name|剛体名|
+|name_e|剛体名英|
+|pos_dump|移動減衰|
+|restitution|反発力|
+|rot_dump|回転減衰|
+|shape|形状 0:球 1:箱 2:カプセル|
+|type|タイプ 0:ボーン追従 1:物理演算 2:物理演算 + Bone位置合わせ|
 
 #### size
+剛体サイズ
 |属性名|意味|
 ---|---
 |a||
 |b||
 |c||
 
+#### pos
+剛体位置
+|属性名|意味|
+---|---
+|x||
+|y||
+|z||
+
 #### rot
+剛体回転
 |属性名|意味|
 ---|---
 |x||
@@ -166,14 +181,16 @@
 ## constraints
 
 ### constraint
+ジョイント
 |属性名|意味|
 ---|---
-|body_A||
-|body_B||
-|name||
-|name_e||
+|body_A|接続剛体Aのインデックス|
+|body_B|接続剛体Bのインデックス|
+|name|ジョイント名|
+|name_e|ジョイント名英|
 
 #### pos
+ジョイント位置
 |属性名|意味|
 ---|---
 |x||
@@ -181,6 +198,7 @@
 |z||
 
 #### rot
+ジョイント回転
 |属性名|意味|
 ---|---
 |x||
@@ -188,7 +206,9 @@
 |z||
 
 #### pos_limit
+移動制限
 ##### from
+下限
 |属性名|意味|
 ---|---
 |x||
@@ -196,6 +216,7 @@
 |z||
 
 ##### to
+上限
 |属性名|意味|
 ---|---
 |x||
@@ -203,7 +224,9 @@
 |z||
 
 #### rot_limit
+回転制限
 ##### from
+下限
 |属性名|意味|
 ---|---
 |x||
@@ -211,6 +234,7 @@
 |z||
 
 ##### to
+上限
 |属性名|意味|
 ---|---
 |x||
@@ -218,6 +242,7 @@
 |z||
 
 #### pos_spring
+バネ移動
 |属性名|意味|
 ---|---
 |x||
@@ -225,6 +250,7 @@
 |z||
 
 #### rot_spring
+バネ回転
 |属性名|意味|
 ---|---
 |x||
