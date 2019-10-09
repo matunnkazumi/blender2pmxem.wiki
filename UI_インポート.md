@@ -4,7 +4,7 @@
 ## 項目
 
 ### PMXファイル for MMD (機能拡張版) (.pmx)
-![インポートパラメータ](images/UI_manual_exporter_parameters.png)
+![インポートパラメータ](images/UI_manual_importer_parameters.png)
 
 #### ボーンの位置を自動調整する
 以下のボーンの位置を調整します。
