@@ -23,3 +23,13 @@ BlenderとPythonのEOL関連。当エクスポーターがサポートするバ�
 |---|---|
 |3.7|2023-06-27|
 |3.9|2025-10|
+
+## BlenderのEOL
+[Long-term Support &mdash; blender.org](https://www.blender.org/download/lts/)
+
+より、LTSはリリースから2年間サポート。
+
+|バージョン|リリース|EOL|
+|---|---|---|
+|2.83|2020年7月|2022年7月|
+|2.93|2021年7月|2023年7月|
