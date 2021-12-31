@@ -16,7 +16,7 @@ BlenderとPythonのEOL関連。当エクスポーターがサポートするバ�
 |2.93.6|3.9.2|
 |3.0|3.9.7|
 
-# PythonのEOL
+## PythonのEOL
 [Python Developer&#39;s Guide: Status of Python branches](https://devguide.python.org/#branchstatus)より抜粋
 
 |バージョン|日付|
