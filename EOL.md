@@ -25,9 +25,7 @@ BlenderとPythonのEOL関連。当エクスポーターがサポートするバ�
 |3.9|2025-10|
 
 ## BlenderのEOL
-[Long-term Support &mdash; blender.org](https://www.blender.org/download/lts/)
-
-より、LTSはリリースから2年間サポート。
+[Long-term Support &mdash; blender.org](https://www.blender.org/download/lts/)より、LTSはリリースから2年間サポート。
 
 |バージョン|リリース|EOL|
 |---|---|---|
