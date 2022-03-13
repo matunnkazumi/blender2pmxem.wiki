@@ -15,6 +15,7 @@ BlenderとPythonのEOL関連。当エクスポーターがサポートするバ�
 |2.92.0|3.7.7|
 |2.93.6|3.9.2|
 |3.0|3.9.7|
+|3.1|3.10.2|
 
 ## PythonのEOL
 [Python Developer&#39;s Guide: Status of Python branches](https://devguide.python.org/#branchstatus)より抜粋
@@ -23,6 +24,7 @@ BlenderとPythonのEOL関連。当エクスポーターがサポートするバ�
 |---|---|
 |3.7|2023-06-27|
 |3.9|2025-10|
+|3.10|2026-10|
 
 ## BlenderのEOL
 [Long-term Support &mdash; blender.org](https://www.blender.org/download/lts/)より、LTSはリリースから2年間サポート。
